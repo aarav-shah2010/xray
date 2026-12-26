@@ -1,5 +1,8 @@
 # X-RAY
 
+> **Live Demo:** [aarav-xray.vercel.app](https://aarav-xray.vercel.app) — Interactive trace explorer + OpenAI/Claude BYOK debugger
+
+
 Click anything in your application and see exactly how it works, from pixels to database.
 
 ![A click on "Place order" lifts the page into films. Time is dragged back until the receipt disappears, then a missing index is tested on a copy of the database](docs/media/demo.gif)
