@@ -1,0 +1,34 @@
+{
+  "name": "xray-devtools",
+  "version": "0.1.0",
+  "description": "Click anything in your application and see exactly how it works, from pixels to database.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.15" },
+  "bin": { "xray": "dist/cli/main.js" },
+  "exports": {
+    "./vite": { "types": "./dist/adapters/vite.d.ts", "default": "./dist/adapters/vite.js" },
+    "./next": { "types": "./dist/adapters/next.d.ts", "default": "./dist/adapters/next.js" },
+    "./next-loader": "./dist/adapters/next-loader.cjs",
+    "./register": "./dist/runtime/register.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run test:unit && npm run test:runtime && npm run test:e2e",
+    "test:unit": "node --test \"test/unit/*.test.mjs\"",
+    "test:runtime": "node --test \"test/runtime/*.test.mjs\"",
+    "test:e2e": "node --test --test-concurrency=2 --test-timeout=60000 \"test/e2e/*.test.mjs\"",
+    "demo": "node dist/cli/main.js dev --cwd examples/shop",
+    "bench": "node bench/run.mjs --json bench/results.json",
+    "bench:compare": "node bench/compare.mjs --save",
+    "bench:real": "node bench/realcode.mjs --save",
+    "bench:ask": "node bench/ask.mjs",
+    "record": "node scripts/record.mjs",
+    "prepack": "npm run build"
+  },
+  "keywords": ["devtools", "tracing", "react", "nextjs", "debugging", "code-intelligence", "architecture", "local-first"],
+  "dependencies": { "typescript": ">=5.4 <6" },
+  "devDependencies": { "@types/node": "^24.0.0" }
+}

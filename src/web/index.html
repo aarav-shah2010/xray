@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>X-RAY</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cg style='mix-blend-mode:multiply'%3E%3Cpath d='M3 11l16-7v14L3 25z' fill='%2388b1c6'/%3E%3Cpath d='M8 13l16-7v14L8 27z' fill='%231d5c86' opacity='.8'/%3E%3Cpath d='M13 15l16-7v14l-16 7z' fill='%23e39a22'/%3E%3C/g%3E%3C/svg%3E" />
+    <link rel="preload" href="/ui/fonts/Literata-Medium.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="/ui/style.css" />
+    <!--boot-->
+  </head>
+  <body>
+    <canvas id="scene" tabindex="0" aria-label="The films. Up and down arrows walk through the steps, number keys open one film, 0 shows all. The details panel is the text version."></canvas>
+    <header id="bar">
+      <strong id="project"></strong>
+      <div class="seg" role="group" aria-label="View">
+        <button data-view="system" aria-pressed="true">System</button>
+        <button data-view="trace" aria-pressed="false">Recording</button>
+      </div>
+      <div id="find"><input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="hits" placeholder="Find, ask or run" aria-label="Find a function, ask a question or run a command" autocomplete="off" spellcheck="false" /><kbd aria-hidden="true">/</kbd><ul id="hits" tabindex="-1" role="listbox" hidden></ul></div>
+      <button id="close" hidden>Close<span> X-RAY</span></button>
+    </header>
+    <nav id="reel" aria-label="Recordings"></nav>
+    <section id="strip" aria-label="Playback" hidden>
+      <div id="transport">
+        <button id="play" aria-label="Play">Play</button>
+        <output id="clock"></output>
+        <span id="pace"></span>
+      </div>
+      <canvas id="lanes" tabindex="0" aria-label="Timeline. Left and right arrows move from step to step."></canvas>
+    </section>
+    <section id="sheet"><button id="grab" aria-label="Show more or less detail"></button><aside id="panel" aria-live="polite"></aside></section>
+    <div id="tip" role="status" hidden></div>
+    <script type="module" src="/ui/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+{
+  "machine": {
+    "node": "25.8.1",
+    "cpu": "Apple M5",
+    "date": "2026-12-26"
+  },
+  "Overhead": {
+    "one call, X-RAY not running": "10.3 ns added",
+    "one call, running but nothing being recorded": "9.9 ns added",
+    "one call, recorded": "0.54 µs",
+    "GET /api/customers/me": "0.24 ms plain, 0.31 ms recorded (+0.07 ms), p95 0.51 / 0.6",
+    "GET /api/products (25 queries)": "0.37 ms plain, 0.85 ms recorded (+0.48 ms), p95 0.56 / 1.29",
+    "POST /api/checkout (slow query)": "40.29 ms plain, 40.78 ms recorded (+0.48 ms), p95 46.66 / 47.05",
+    "app memory": "147 MB plain, 232 MB with X-RAY",
+    "click that re-renders 29 components": "2.5 ms plain, 2.4 ms recorded (+-0.1 ms)"
+  },
+  "Source mapping": {
+    "files (this project, both examples, Express, Vite client)": 57,
+    "function locations that start a function": "860 of 860",
+    "function names found at their location": "756 of 756",
+    "identifiers mapped back to themselves": "20876 of 20876 (100%), 12 without a mapping"
+  },
+  "Trace accuracy, Node": {
+    "random async programs, all running at once": 120,
+    "real calls recorded under the right caller": "5311 of 5311 (100%)",
+    "calls given a caller that is not the real one": 0,
+    "calls whose caller was lost, shown as a gap": 0,
+    "calls recorded in the wrong trace": 0
+  },
+  "Trace accuracy, browser": {
+    "random async programs, all running at once": 120,
+    "real calls recorded under the right caller": "5311 of 5311 (100%)",
+    "calls given a caller that is not the real one": 0,
+    "calls whose caller was lost, shown as a gap": 0,
+    "calls recorded in the wrong trace": 0
+  },
+  "Indexing": {
+    "shop, cold": "18 files in 4.3 ms",
+    "5000 files, cold": "0.81 s, 15000 functions, 15000 relationships",
+    "memory for that index": "13 MB",
+    "5000 files, unchanged": "86 ms",
+    "5000 files, one changed": "90 ms"
+  },
+  "Interface": {
+    "system map, shop": "60 frames/s, drawing 0.2 ms median, 0.3 ms p95",
+    "recording of 4,000 steps, playing": "60 frames/s, drawing 0.6 ms median, 0.7 ms p95",
+    "system map, 5,000 files": "60 frames/s, drawing 10.7 ms median, 12 ms p95"
+  },
+  "Compared with built-in tools": {
+    "Which function handled the click": {
+      "chrome": true,
+      "node": false,
+      "xray": true
+    },
+    "Which components rendered again": {
+      "chrome": true,
+      "node": false,
+      "xray": true
+    },
+    "Which prop made them render again": {
+      "chrome": true,
+      "node": false,
+      "xray": true
+    },
+    "Which request was sent": {
+      "chrome": true,
+      "node": false,
+      "xray": true
+    },
+    "Which server function was slow": {
+      "chrome": false,
+      "node": true,
+      "xray": true
+    },
+    "The exact line of the slow query": {
+      "chrome": false,
+      "node": true,
+      "xray": true
+    },
+    "The SQL that ran": {
+      "chrome": false,
+      "node": false,
+      "xray": true
+    },
+    "Why the query was slow": {
+      "chrome": false,
+      "node": false,
+      "xray": true
+    },
+    "Every server function that ran, even the fast ones": {
+      "chrome": false,
+      "node": false,
+      "xray": true
+    },
+    "One unbroken path from the click to the query": {
+      "chrome": false,
+      "node": false,
+      "xray": true
+    },
+    "What the fix would change, measured": {
+      "chrome": false,
+      "node": false,
+      "xray": true
+    }
+  },
+  "Real programs, rewritten and recorded": {
+    "typescript": {
+      "files": 1,
+      "functions": 18200,
+      "outputBytes": 392382,
+      "repeatable": true,
+      "sameWithoutXray": true,
+      "sameWhileRecorded": true,
+      "spansKept": 4000,
+      "ms": [
+        703,
+        1659,
+        2244
+      ]
+    },
+    "react": {
+      "files": 43,
+      "functions": 6133,
+      "outputBytes": 131828,
+      "repeatable": true,
+      "sameWithoutXray": true,
+      "sameWhileRecorded": true,
+      "spansKept": 4000,
+      "ms": [
+        44,
+        53,
+        72
+      ]
+    },
+    "express": {
+      "files": 126,
+      "functions": 886,
+      "outputBytes": 158828,
+      "repeatable": true,
+      "sameWithoutXray": true,
+      "sameWhileRecorded": true,
+      "spansKept": 12041,
+      "ms": [
+        126,
+        182,
+        188
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+* { box-sizing: border-box; margin: 0; }
+body { font: 15px/1.5 Avenir Next, Avenir, Segoe UI, sans-serif; color: #2a2320; background: #f3efe9; }
+.page { max-width: 1240px; margin: 0 auto; padding: 24px 32px; }
+header { display: flex; align-items: center; gap: 24px; margin-bottom: 24px; }
+h1 { font-size: 24px; letter-spacing: -.02em; }
+input { flex: 1; max-width: 420px; padding: 10px 14px; font: inherit; border: 1px solid #cfc6bb; border-radius: 6px; background: #fff; }
+.account { margin-left: auto; color: #6d625a; }
+main { display: grid; grid-template-columns: 1fr 320px; gap: 28px; align-items: start; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
+.card { background: #fff; border-radius: 8px; padding: 12px; display: grid; gap: 6px; }
+.card h2 { font-size: 15px; font-weight: 600; }
+.swatch { height: 92px; border-radius: 5px; }
+.rating { color: #8a7d73; font-size: 13px; margin-left: 6px; }
+button { font: inherit; font-weight: 600; padding: 8px 12px; border: 1px solid #2a2320; border-radius: 6px; background: none; cursor: pointer; }
+button:hover { background: #2a2320; color: #fff; }
+aside { display: grid; gap: 18px; }
+.cart, .recs { background: #fff; border-radius: 8px; padding: 18px; display: grid; gap: 10px; }
+.cart h2, .recs h2 { font-size: 17px; }
+ul { list-style: none; padding: 0; display: grid; gap: 6px; }
+li { display: flex; justify-content: space-between; gap: 12px; }
+.checkout { background: #2f5d50; border-color: #2f5d50; color: #fff; padding: 12px; }
+.checkout:disabled { opacity: .7; }
+.receipt { display: grid; background: #e6efe9; border-radius: 6px; padding: 12px; }
+.quiet { color: #8a7d73; }
+[role=alert] { color: #a3341c; }
+@media (max-width: 760px) { main { grid-template-columns: 1fr; } header { flex-wrap: wrap; } }

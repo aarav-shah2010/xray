@@ -1,0 +1,8 @@
+{
+  "name": "next-notes",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node node_modules/next/dist/bin/next dev --port ${PORT:-5190} --hostname 127.0.0.1", "dev:webpack": "node node_modules/next/dist/bin/next dev --webpack --port ${PORT:-5190} --hostname 127.0.0.1" },
+  "dependencies": { "next": "16.2.10", "react": "19.2.4", "react-dom": "19.2.4" },
+  "devDependencies": { "@types/node": "^24", "@types/react": "^19", "typescript": "^5.9" }
+}

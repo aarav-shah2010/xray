@@ -1,0 +1,9 @@
+node_modules
+dist
+.xray
+.next
+*.db
+*.db-*
+.DS_Store
+*.log
+next-env.d.ts

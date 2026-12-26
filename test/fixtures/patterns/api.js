@@ -1,0 +1,1 @@
+export async function api(req, res) { res.setHeader('content-type', 'application/json'); await new Promise((r) => setTimeout(r, 60)); if (req.url.startsWith('/like-fail')) { res.statusCode = 409; return res.end('{"error":"already liked"}'); } res.end(JSON.stringify({ ok: 1, n: 7 })); }
