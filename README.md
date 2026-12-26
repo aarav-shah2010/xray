@@ -158,3 +158,7 @@ The main ones, with the rest in [docs/limitations.md](docs/limitations.md):
 ## More
 
 [How it works](docs/architecture.md), [research and comparisons](docs/research.md), [contributing](CONTRIBUTING.md). MIT licensed. The bundled Geist and Literata fonts are under the SIL Open Font License.
+
+---
+
+Author: [Aarav Shah](https://github.com/aarav-shah2010) (`aarav-shah2010`)
